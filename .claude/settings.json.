@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node doctor.mjs:*)",
+      "Bash(node scan.mjs:*)",
+      "Bash(node check-liveness.mjs:*)"
+    ]
+  }
+}
