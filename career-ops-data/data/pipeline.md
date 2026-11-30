@@ -83,4 +83,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/jobgether/450d6e4b-ad04-4f6e-ac49-ca731d882078 | Jobgether | Salesforce Subject Matter Expert (I-IV) | US; Remote | posted: 2026-11-27 | yrs: 2/4/6/8+
 - [ ] https://jobs.lever.co/jobgether/44db1698-8449-4be4-af43-4ffe100f492d | Jobgether | Salesforce Subject Matter Expert (I-IV) - Remote (San Francisco Bay Area) | San Francisco Bay Area; Remote | posted: 2026-11-27 | yrs: 2/4/6/8+
 
+- [ ] https://jobs.lever.co/sitetracker/8a970319-683c-4e73-9f4b-83174cda070f | Sitetracker | Senior Salesforce Engineer | Bangalore | posted: 2026-10-29 | yrs: none stated
+
 ## Processed

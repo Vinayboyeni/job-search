@@ -74,7 +74,7 @@ compensation:
   target_range: "12-18 LPA"     # Your target total comp
   currency: "INR"
   minimum: "12 LPA"               # Walk-away number
-  location_flexibility: "Hyderabad (on-site/hybrid) or fully remote"
+  location_flexibility: "Anywhere in India (on-site/hybrid, Hyderabad preferred) or fully remote"
 
 location:
   country: "India"

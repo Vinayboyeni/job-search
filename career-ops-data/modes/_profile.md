@@ -65,8 +65,8 @@ No public demo URL on file. Point to the Electra Warranty Intelligence hackathon
 
 ## Your Location Policy
 
-- Accepts: **Hyderabad/Secunderabad** (on-site, hybrid or remote) and **fully remote** roles open to candidates in India.
-- Other Indian cities (Bengaluru, Pune and so on) only if the role is remote. An on-site or hybrid role outside Hyderabad scores low on location.
+- Accepts: **any city in India** (on-site, hybrid or remote; Hyderabad/Secunderabad preferred) and **fully remote** roles open to candidates in India.
+- Roles in other Indian cities (Bengaluru, Pune, Chennai, Mumbai, Gurugram, Noida and so on) are acceptable in any mode; Hyderabad or remote is a small plus, not a requirement.
 - Remote roles restricted to US, EU or other non-India residents: not eligible. Score 1.0 on location.
 - Timezone: IST. Open to partial US/EU overlap for remote roles.
 
